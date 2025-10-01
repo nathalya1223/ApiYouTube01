@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AppYoutube - Frontend</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>AppYoutube</h1>
+  </header>
+
+  <main class="container">
+    <aside class="sidebar">
+      <section>
+        <h2>Canais</h2>
+        <ul id="channelsList" class="list"></ul>
+        <form id="channelForm" class="form">
+          <h3>Criar canal</h3>
+          <input type="text" id="channelName" placeholder="Nome do canal" required />
+          <textarea id="channelDesc" placeholder="Descrição (opcional)"></textarea>
+          <button type="submit">Criar canal</button>
+        </form>
+      </section>
+    </aside>
+
+    <section class="content">
+      <div class="toolbar">
+        <h2>Vídeos</h2>
+        <div class="actions">
+        </div>
+      </div>
+
+      <div id="videosContainer" class="cards"></div>
+
+      <form id="videoForm" class="form">
+        <h3>Adicionar vídeo</h3>
+        <input type="text" id="videoTitle" placeholder="Título" required />
+        <input type="url" id="videoUrl" placeholder="URL do vídeo (ex: https://...)" required />
+        <select id="videoChannel">
+          <option value="">Selecione um canal (opcional)</option>
+        </select>
+        <textarea id="videoDesc" placeholder="Descrição (opcional)"></textarea>
+        <button type="submit">Adicionar vídeo</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>Feito com amor — Frontend simples para testes</small>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
+
